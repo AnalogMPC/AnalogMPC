@@ -1,0 +1,90 @@
+# Modified from MuJoCo MPC to include the AnalogMPC citation.
+cff-version: 1.2.0
+title: "AnalogMPC"
+url: "https://github.com/AnalogMPC/AnalogMPC"
+authors:
+  - family-names: Perry
+    given-names: Yarin
+  - family-names: Canakci
+    given-names: Burcu
+  - family-names: Gkantsidis
+    given-names: Christos
+  - family-names: Kalinin
+    given-names: Kirill P.
+  - family-names: Chu
+    given-names: Jiaqi
+  - family-names: Clegg
+    given-names: James H.
+  - family-names: Cletheroe
+    given-names: Daniel
+  - family-names: Kelly
+    given-names: Douglas J.
+  - family-names: Parmigiani
+    given-names: Francesca
+  - family-names: Ballani
+    given-names: Hitesh
+  - family-names: Schapira
+    given-names: Michael
+message: "If you use this software, please cite the papers below."
+preferred-citation:
+  authors:
+  - family-names: Perry
+    given-names: Yarin
+  - family-names: Canakci
+    given-names: Burcu
+  - family-names: Gkantsidis
+    given-names: Christos
+  - family-names: Kalinin
+    given-names: Kirill P.
+  - family-names: Chu
+    given-names: Jiaqi
+  - family-names: Clegg
+    given-names: James H.
+  - family-names: Cletheroe
+    given-names: Daniel
+  - family-names: Kelly
+    given-names: Douglas J.
+  - family-names: Parmigiani
+    given-names: Francesca
+  - family-names: Ballani
+    given-names: Hitesh
+  - family-names: Schapira
+    given-names: Michael
+  doi: 10.1145/3820506
+  issue: 12
+  journal: "Communications of the ACM"
+  month: 12
+  start: 50
+  end: 59
+  title: "Beyond Bits: Analog Computing for Real-Time Control"
+  type: article
+  url: "https://doi.org/10.1145/3820506"
+  volume: 69
+  year: 2026
+references:
+  - authors:
+    - family-names: Howell
+      given-names: Taylor
+    - family-names: Gileadi
+      given-names: Nimrod
+    - family-names: Tunyasuvunakool
+      given-names: Saran
+    - family-names: Zakka
+      given-names: Kevin
+    - family-names: Erez
+      given-names: Tom
+    - family-names: Tassa
+      given-names: Yuval
+    date-published: "2022-12-01"
+    doi: 10.48550/ARXIV.2212.00541
+    month: 12
+    publisher:
+      name: arXiv
+    title: "Predictive Sampling: Real-time Behaviour Synthesis with MuJoCo"
+    type: article
+    url: "https://arxiv.org/abs/2212.00541"
+    year: 2022
+
+# Original software:
+# title: "MuJoCo MPC (MJPC)"
+# url: "https://github.com/google-deepmind/mujoco_mpc"
